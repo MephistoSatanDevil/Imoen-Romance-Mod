@@ -10,13 +10,16 @@ README ~imoenRomance/README.txt~
 
 //this sets up weidu variables
 ALWAYS
- ACTION_DEFINE_ARRAY tra_reload BEGIN setup END
+ ACTION_DEFINE_ARRAY tra_reload BEGIN END
+ ACTION_DEFINE_ARRAY tra_noconvert BEGIN setup END
  LAF HANDLE_CHARSETS
  INT_VAR
+ from_utf8=1
  infer_charset = 1
  STR_VAR
  tra_path = EVAL ~%MOD_FOLDER%/tra~
  reload_array = tra_reload
+ noconvert_array = tra_noconvert
  END
  END
  AUTO_TRA ~imoenRomance/tra/%s~
